@@ -1,5 +1,5 @@
-gitignore# Xcode
 xcuserdata/
+*.xcuserdatad
 *.xcuserstate
 DerivedData/
 .build/
