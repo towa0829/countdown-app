@@ -35,7 +35,8 @@ struct ContentView: View {
                             .padding(.top, 60)
                     }
                 }
-                .padding(20)
+                .padding(.horizontal, 16)
+                .padding(.vertical, 20)
             }
         }
         .sheet(isPresented: $isEditing) {
@@ -46,18 +47,18 @@ struct ContentView: View {
     /// 左に「●その日まで」のバッジ、右に編集ボタン。
     private var headerRow: some View {
         HStack {
-            HStack(spacing: 6) {
+            HStack(spacing: 8) {
                 Circle()
                     .fill(Theme.accent)
-                    .frame(width: 8, height: 8)
+                    .frame(width: 10, height: 10)
                 Text("その日まで")
-                    .font(.system(size: 13, weight: .semibold, design: .rounded))
+                    .font(.system(size: 17, weight: .semibold, design: .rounded))
                     .foregroundStyle(Theme.textSecondary)
             }
             Spacer()
             if store.goal != nil {
                 Button("編集") { isEditing = true }
-                    .font(.system(size: 14, weight: .semibold, design: .rounded))
+                    .font(.system(size: 17, weight: .semibold, design: .rounded))
                     .foregroundStyle(Theme.accentStrong)
             }
         }

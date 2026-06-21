@@ -20,7 +20,7 @@ struct CountdownView: View {
                 AchievedMessageView()
             } else {
                 let components = Self.breakDown(remaining)
-                HStack(spacing: 10) {
+                HStack(spacing: 5) {
                     TimeUnitCard(value: components.days, label: "日")
                     colon
                     TimeUnitCard(value: components.hours, label: "時間")
@@ -35,7 +35,7 @@ struct CountdownView: View {
 
     private var colon: some View {
         Text(":")
-            .font(.system(size: 24, weight: .bold, design: .rounded))
+            .font(.system(size: 16, weight: .bold, design: .rounded))
             .foregroundStyle(Theme.textSecondary.opacity(0.6))
     }
 

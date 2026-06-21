@@ -14,19 +14,20 @@ struct TimeUnitCard: View {
     var animateOnChange: Bool = false
 
     var body: some View {
-        VStack(spacing: 4) {
+        VStack(spacing: 6) {
             Text(String(format: "%02d", value))
-                .font(.system(size: 32, weight: .bold, design: .rounded))
+                .font(.system(size: 40, weight: .bold, design: .rounded))
                 .monospacedDigit()
                 .foregroundStyle(Theme.accent)
                 .contentTransition(.numericText())
                 .animation(animateOnChange ? .spring(response: 0.35, dampingFraction: 0.6) : nil, value: value)
+                .minimumScaleFactor(0.8)
 
             Text(label)
-                .font(.system(size: 12, weight: .medium, design: .rounded))
+                .font(.system(size: 13, weight: .medium, design: .rounded))
                 .foregroundStyle(Theme.textSecondary)
         }
-        .frame(width: 64, height: 64)
+        .frame(width: 74, height: 88)
         .background(
             RoundedRectangle(cornerRadius: Theme.cardCornerRadius)
                 .fill(Theme.cardBackground)
