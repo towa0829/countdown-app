@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		8A1DC8272FE811DA00B18B07 /* countdown-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "countdown-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A1DC8362FE8120200B18B07 /* requirements.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = requirements.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +33,7 @@
 		8A1DC81E2FE811DA00B18B07 = {
 			isa = PBXGroup;
 			children = (
+				8A1DC8352FE811F300B18B07 /* docs */,
 				8A1DC8292FE811DA00B18B07 /* countdown-app */,
 				8A1DC8282FE811DA00B18B07 /* Products */,
 			);
@@ -43,6 +45,14 @@
 				8A1DC8272FE811DA00B18B07 /* countdown-app.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8A1DC8352FE811F300B18B07 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				8A1DC8362FE8120200B18B07 /* requirements.md */,
+			);
+			path = docs;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
